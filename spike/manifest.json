@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Auto-PiP Spike",
+  "version": "0.0.1",
+  "description": "最小驗證：切換分頁時自動觸發懸浮播放器（Media Session auto-PiP）",
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.youtube.com/*",
+        "*://*.bilibili.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "all_frames": true,
+      "world": "MAIN"
+    }
+  ]
+}
