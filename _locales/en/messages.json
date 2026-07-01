@@ -1,6 +1,6 @@
 {
   "appName": { "message": "Auto Floating Player" },
-  "appDesc": { "message": "Automatically continues a playing video in a floating Picture-in-Picture window when you switch tabs, and closes it when you switch back." },
+  "appDesc": { "message": "Keeps a playing video in a floating Picture-in-Picture window when you switch tabs, and closes it when you switch back." },
   "enableGlobally": { "message": "Enable globally" },
   "notApplicable": { "message": "(Not available on this page)" },
   "disableOnSite": { "message": "Disable on this site" },
