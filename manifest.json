@@ -1,13 +1,14 @@
 {
   "manifest_version": 3,
-  "name": "Auto Floating Player",
+  "name": "__MSG_appName__",
   "version": "1.0.0",
-  "description": "切換分頁時自動以懸浮播放器（子母畫面）繼續播放正在播放的影片。",
+  "description": "__MSG_appDesc__",
+  "default_locale": "en",
   "permissions": ["storage", "activeTab"],
   "background": { "service_worker": "src/background.js" },
   "action": {
     "default_popup": "src/popup.html",
-    "default_title": "Auto Floating Player"
+    "default_title": "__MSG_appName__"
   },
   "options_page": "src/options.html",
   "icons": {

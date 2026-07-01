@@ -49,7 +49,8 @@ This extension collects nothing. Your settings are stored locally in Chrome and 
 
 ## Language（語言）
 
-主要語言可選 **English** 或 **繁體中文**；兩者皆可，之後可再加翻譯。
+外掛本身已內建多語系（`_locales/`：英/日/繁中/簡中），**UI 會自動依使用者的瀏覽器語言切換**，找不到時退回英文。
+商店後台的「主要語言」建議設 **English**；名稱與描述會依 `_locales` 各語系的 `appName` / `appDesc` 自動在地化顯示。
 
 ---
 

@@ -17,6 +17,7 @@ zip -r -q "$OUT" \
   manifest.json \
   icons \
   src \
+  _locales \
   -x "*.DS_Store"
 
 echo "已產生：$OUT"

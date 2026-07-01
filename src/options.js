@@ -1,5 +1,15 @@
 const DEFAULTS = { enabled: true, blocklist: [] };
 
+const t = (key) => chrome.i18n.getMessage(key);
+
+function applyStaticI18n() {
+  document.querySelectorAll("[data-i18n]").forEach((el) => {
+    const msg = t(el.getAttribute("data-i18n"));
+    if (msg) el.textContent = msg;
+  });
+  document.title = t("settingsHeading");
+}
+
 function notifyChanged() {
   chrome.runtime.sendMessage({ type: "SETTINGS_CHANGED" });
 }
@@ -48,7 +58,7 @@ async function render() {
 
     const btn = document.createElement("button");
     btn.className = "remove";
-    btn.textContent = "移除";
+    btn.textContent = t("remove");
     btn.onclick = () => removeHost(host);
 
     li.appendChild(span);
@@ -62,4 +72,5 @@ chrome.storage.onChanged.addListener((_changes, area) => {
   if (area === "sync") render();
 });
 
+applyStaticI18n();
 render();

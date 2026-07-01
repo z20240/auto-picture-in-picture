@@ -1,0 +1,13 @@
+{
+  "appName": { "message": "Auto Floating Player" },
+  "appDesc": { "message": "タブを切り替えると、再生中の動画を自動でピクチャー・イン・ピクチャーのフローティング再生に切り替え、元のタブに戻ると自動で閉じます。" },
+  "enableGlobally": { "message": "全体で有効化" },
+  "notApplicable": { "message": "（このページでは利用できません）" },
+  "disableOnSite": { "message": "このサイトで無効化" },
+  "enableOnSite": { "message": "このサイトで有効化" },
+  "manageBlocklist": { "message": "ブロックリストを管理…" },
+  "settingsHeading": { "message": "Auto Floating Player 設定" },
+  "blocklistHeading": { "message": "ブロックリスト（これらのサイトでは自動フローティングしません）" },
+  "blocklistEmpty": { "message": "ブロック中のサイトはありません。" },
+  "remove": { "message": "削除" }
+}

@@ -1,5 +1,14 @@
 const DEFAULTS = { enabled: true, blocklist: [] };
 
+const t = (key) => chrome.i18n.getMessage(key);
+
+function applyStaticI18n() {
+  document.querySelectorAll("[data-i18n]").forEach((el) => {
+    const msg = t(el.getAttribute("data-i18n"));
+    if (msg) el.textContent = msg;
+  });
+}
+
 async function getCurrentHost() {
   const [tab] = await chrome.tabs.query({ active: true, currentWindow: true });
   try {
@@ -16,11 +25,11 @@ async function load() {
   const host = await getCurrentHost();
 
   document.getElementById("enabled").checked = enabled;
-  document.getElementById("host").textContent = host || "(此頁面不適用)";
+  document.getElementById("host").textContent = host || t("notApplicable");
 
   const btn = document.getElementById("siteToggle");
   const blocked = host && blocklist.indexOf(host) !== -1;
-  btn.textContent = !host ? "—" : blocked ? "在本站啟用" : "在本站停用";
+  btn.textContent = !host ? "—" : blocked ? t("enableOnSite") : t("disableOnSite");
   btn.disabled = !host;
 
   document.getElementById("enabled").onchange = async (e) => {
@@ -40,4 +49,5 @@ async function load() {
   document.getElementById("manage").onclick = () => chrome.runtime.openOptionsPage();
 }
 
+applyStaticI18n();
 load();

@@ -1,0 +1,13 @@
+{
+  "appName": { "message": "Auto Floating Player" },
+  "appDesc": { "message": "切換分頁時，自動以懸浮子母畫面繼續播放正在播放的影片，切回原分頁時自動關閉。" },
+  "enableGlobally": { "message": "全域啟用" },
+  "notApplicable": { "message": "（此頁面不適用）" },
+  "disableOnSite": { "message": "在本站停用" },
+  "enableOnSite": { "message": "在本站啟用" },
+  "manageBlocklist": { "message": "管理黑名單…" },
+  "settingsHeading": { "message": "Auto Floating Player 設定" },
+  "blocklistHeading": { "message": "黑名單（這些網站不自動懸浮）" },
+  "blocklistEmpty": { "message": "目前沒有任何封鎖的網站。" },
+  "remove": { "message": "移除" }
+}

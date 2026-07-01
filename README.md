@@ -55,6 +55,7 @@ node --test
   - `src/bridge.js` — isolated world，讀設定、把「本站是否啟用」傳給主世界
   - `src/logic.js` + `src/content.js` — 主世界（MAIN），偵測影片、註冊 auto-PiP handler
   - `src/popup.*` — 開關 UI
+  - `_locales/` — 多語系字串（en / ja / zh_TW / zh_CN）；UI 依瀏覽器語言自動切換，退回 en
   - `spike/` — 最初驗證可行性的最小範例，保留作參考
 
 ## 手動驗收清單
