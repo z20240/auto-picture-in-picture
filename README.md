@@ -42,6 +42,14 @@
 node --test
 ```
 
+- 產生上架 zip：
+
+```bash
+./scripts/package.sh   # 輸出 dist/auto-floating-player-vX.Y.Z.zip
+```
+
+上架文案見 `docs/store-listing.md`，隱私政策見 `PRIVACY.md`。
+
 - 結構：
   - `src/background.js` — service worker，設定的唯一真實來源
   - `src/bridge.js` — isolated world，讀設定、把「本站是否啟用」傳給主世界
