@@ -1,4 +1,4 @@
-# Auto Floating Player
+# Auto Picture in Picture
 
 切換分頁時，**自動**把正在播放的影片變成懸浮播放器（子母畫面 / Picture-in-Picture），切回原分頁時自動關閉。複製 Arc browser 的體驗，但不需要手動點任何按鈕。
 

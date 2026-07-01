@@ -1,8 +1,8 @@
-# Privacy Policy — Auto Floating Player
+# Privacy Policy — Auto Picture in Picture
 
 _Last updated: 2026-07-01_
 
-Auto Floating Player does **not** collect, store, transmit, or share any
+Auto Picture in Picture does **not** collect, store, transmit, or share any
 personal data or browsing information.
 
 ## What the extension stores

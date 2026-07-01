@@ -7,7 +7,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 
 VERSION=$(node -e "process.stdout.write(require('./manifest.json').version)")
-OUT="dist/auto-floating-player-v${VERSION}.zip"
+OUT="dist/auto-picture-in-picture-v${VERSION}.zip"
 
 rm -rf dist
 mkdir -p dist

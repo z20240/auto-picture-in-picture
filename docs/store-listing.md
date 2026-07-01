@@ -7,7 +7,7 @@
 ## Product name（名稱，≤ 45 字元）
 
 ```
-Auto Floating Player
+Auto Picture in Picture
 ```
 
 ## Summary / Short description（摘要，≤ 132 字元）
@@ -19,7 +19,7 @@ Automatically pops a playing video into a floating Picture-in-Picture window whe
 ## Detailed description（詳細說明）
 
 ```
-Auto Floating Player brings the "automatic mini player" experience to any Chrome tab.
+Auto Picture in Picture brings the "automatic mini player" experience to any Chrome tab.
 
 When you switch away from a tab that is playing a video, the video automatically continues in a floating Picture-in-Picture window. When you switch back, the floating window closes automatically. No clicking, no shortcuts — it just works.
 

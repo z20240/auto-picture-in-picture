@@ -15,7 +15,7 @@ def font(sz, bold=False):
     return ImageFont.load_default()
 def ctext(y, t, f, fill):
     d.text(((W - d.textlength(t, font=f)) / 2, y), t, font=f, fill=fill)
-ctext(96, "Auto Floating Player", font(58, True), DARK)
+ctext(96, "Auto Picture in Picture", font(58, True), DARK)
 ctext(180, "Switch tabs — your video keeps playing in a floating window.", font(28), (90, 90, 96))
 def tri(cx, cy, s, fill):
     d.polygon([(cx-s*0.32, cy-s*0.5), (cx-s*0.32, cy+s*0.5), (cx+s*0.5, cy)], fill=fill)

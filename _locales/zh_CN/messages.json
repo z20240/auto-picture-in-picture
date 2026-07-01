@@ -1,12 +1,12 @@
 {
-  "appName": { "message": "Auto Floating Player" },
+  "appName": { "message": "Auto Picture in Picture" },
   "appDesc": { "message": "切换标签页时，自动以画中画悬浮窗继续播放正在播放的视频，切回原标签页时自动关闭。" },
   "enableGlobally": { "message": "全局启用" },
   "notApplicable": { "message": "（此页面不适用）" },
   "disableOnSite": { "message": "在本站停用" },
   "enableOnSite": { "message": "在本站启用" },
   "manageBlocklist": { "message": "管理黑名单…" },
-  "settingsHeading": { "message": "Auto Floating Player 设置" },
+  "settingsHeading": { "message": "Auto Picture in Picture 设置" },
   "blocklistHeading": { "message": "黑名单（这些网站不自动悬浮）" },
   "blocklistEmpty": { "message": "目前没有任何屏蔽的网站。" },
   "remove": { "message": "移除" }
