@@ -19,28 +19,29 @@ Automatically pops a playing video into a floating Picture-in-Picture window whe
 ## Detailed description（詳細說明）
 
 ```
-Auto Picture in Picture brings the "automatic mini player" experience to any Chrome tab.
+Your video should never stop just because you switched tabs.
 
-When you switch away from a tab that is playing a video, the video automatically continues in a floating Picture-in-Picture window. When you switch back, the floating window closes automatically. No clicking, no shortcuts — it just works.
+Auto Picture in Picture keeps your video playing in a floating mini window the moment you leave the tab — and closes it the moment you come back. No buttons. No shortcuts. No pop-up you have to hunt for. You just switch tabs, and your video floats along with you.
 
-HOW IT WORKS
-It uses Chrome's built-in Media Session auto Picture-in-Picture mechanism, so the floating player is triggered by the browser itself when you leave the tab. (Note: the first time you switch away, Chrome may require you to have interacted with the page first; this is normal browser behavior.)
+THE MAGIC: ZERO CLICKS
+Every other Picture-in-Picture extension makes you do the work — click the icon, press a shortcut, right-click twice. This one doesn't ask anything of you. Start a video, switch tabs, and it's already floating. Switch back, and it's gone. It feels less like an extension and more like the way your browser should have worked all along.
 
-WHEN IT TRIGGERS
-To avoid ads and background clips, the floating player only activates for a video that is:
-- currently playing,
-- not muted (has audible sound), and
-- large enough on screen.
-If several videos qualify, the largest one is chosen.
+Reply to an email while the tutorial keeps playing. Skim a second article without losing your podcast's video. Keep the game on screen while you look something up. Your video simply follows you.
 
-CONTROLS
-Click the extension icon to:
-- Toggle the feature globally on/off.
-- Disable it on the current site.
-Open "Manage blocklist" to see every disabled site and remove them individually.
+SMART BY DEFAULT
+It only floats videos you actually care about — ones that are playing, have sound, and are big enough to matter. Ads, muted autoplay loops, and tiny background clips are ignored, so the mini window never pops up when you don't want it.
 
-PRIVACY
-This extension collects nothing. Your settings are stored locally in Chrome and synced only through your own Chrome account. No data is sent anywhere.
+FULLY IN YOUR CONTROL
+- One toggle to turn it on or off everywhere.
+- One click to disable it on any site you don't want it on.
+- A simple blocklist page to review and undo those choices anytime.
+
+PRIVATE BY DESIGN
+Auto Picture in Picture collects nothing. It has no analytics, no tracking, and no servers. Your only settings — the on/off switch and your blocklist — stay in your own Chrome account. Nothing ever leaves your browser.
+
+Install it once, forget it's there, and enjoy video that never gets left behind.
+
+(Tip: the very first time you switch away from a page, Chrome may need you to have interacted with it first — a one-time browser rule. After that, it's completely automatic.)
 ```
 
 ## Category（分類）
