@@ -4,6 +4,7 @@
   "version": "1.0.0",
   "description": "切換分頁時自動以懸浮播放器（子母畫面）繼續播放正在播放的影片。",
   "permissions": ["storage", "tabs"],
+  "host_permissions": ["<all_urls>"],
   "background": { "service_worker": "src/background.js" },
   "action": {
     "default_popup": "src/popup.html",
