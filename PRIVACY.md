@@ -35,4 +35,4 @@ Chrome itself. The developer has no access to them.
 
 ## Contact
 
-For questions about this policy, contact the developer.
+For questions about this policy, contact the developer at sel@4in-tech.com.
