@@ -36,6 +36,8 @@ async function load() {
     chrome.runtime.sendMessage({ type: "SETTINGS_CHANGED" });
     load();
   };
+
+  document.getElementById("manage").onclick = () => chrome.runtime.openOptionsPage();
 }
 
 load();
